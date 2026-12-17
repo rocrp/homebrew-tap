@@ -1,6 +1,19 @@
 # homebrew-tap
 Homebrew tap for rocrp's projects
 
+## smolstep
+
+SmolStep, a STEP (`.step`/`.stp`) viewer with an explode slider and Quick Look
+previews, for Apple Silicon Macs (macOS 15+). Source: https://github.com/rocrp/smolstep
+
+```sh
+brew install --cask rocrp/tap/smolstep
+brew uninstall --zap smolstep   # also removes settings and caches
+```
+
+Open the app once after installing so Finder uses it for Quick Look previews.
+SmolStep's Release workflow updates this cask on every `v*` tag.
+
 ## usb-devices
 
 Native USB serial inventory for Apple Silicon Macs (binary minimum macOS 11).
