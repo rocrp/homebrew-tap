@@ -1,6 +1,6 @@
 cask "smolstep" do
-  version "0.1.0"
-  sha256 "237ea94ce70fc1814d7ce1291c137a7de9fb47b65793722312f3ffcbc1ab5703"
+  version "0.2.0"
+  sha256 "9cbe61b95fcf484e81fff14b7e85b52c335e5a3c5caf80ee19565b9d6e09d64f"
 
   url "https://github.com/rocrp/smolstep/releases/download/v#{version}/SmolStep-#{version}.dmg"
   name "SmolStep"
