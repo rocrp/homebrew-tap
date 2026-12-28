@@ -1,18 +1,18 @@
 class Voii < Formula
   desc "Send push notifications via APNs from the terminal"
   homepage "https://github.com/rocrp/homebrew-tap"
-  version "0.2.0"
+  version "0.3.0"
   license :cannot_represent
 
   on_macos do
     on_arm do
-      url "https://github.com/rocrp/homebrew-tap/releases/download/cli-v0.2.0/voii-cli-v0.2.0-darwin-arm64.tar.gz"
-      sha256 "19321ef37379a5aa082edde3a76becfb16dc3928fd08ebab2f106bcaec396c47"
+      url "https://github.com/rocrp/homebrew-tap/releases/download/cli-v0.3.0/voii-cli-v0.3.0-darwin-arm64.tar.gz"
+      sha256 "fe3cf2c0ff4105012663bf9be902376b1967e8921188b3829fbc13094e086dc1"
     end
 
     on_intel do
-      url "https://github.com/rocrp/homebrew-tap/releases/download/cli-v0.2.0/voii-cli-v0.2.0-darwin-amd64.tar.gz"
-      sha256 "311f93fe49853bfdcdb19c5120bb772c4df5c788cdb4660f16a0502e8b1de396"
+      url "https://github.com/rocrp/homebrew-tap/releases/download/cli-v0.3.0/voii-cli-v0.3.0-darwin-amd64.tar.gz"
+      sha256 "99e6c44bfc3d0a393587770a7f79940e8ea173d5f578854f3dface04fe0922e1"
     end
   end
 
